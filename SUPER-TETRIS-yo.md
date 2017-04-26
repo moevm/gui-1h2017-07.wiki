@@ -1,4 +1,4 @@
-#SUPER TETRIS
+# SUPER TETRIS
 
 ##Список участников:
 * Попова Дарья
